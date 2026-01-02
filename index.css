@@ -1,0 +1,116 @@
+@font-face {
+    font-family: 'new';
+    src: url('./HelveticaNowDisplay-Light.ttf');
+}
+
+@font-face {
+    font-family: brand;
+    src: url('./Fishel.ttf');
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'new';
+}
+
+html,body{
+    height:100%;
+    width:100%;
+}
+
+#main{
+    height:100%;
+    width:100%;
+    color:#111;
+}
+
+#main>h1{
+    font-size : 250px;
+    padding-left:140px;
+    font-weight:400;
+}
+
+#nav{
+    padding : 30px 70px;
+    display : flex;
+    justify-content : space-between;
+}
+
+#nav>h1{
+    font-family:brand;
+    margin-left : -5%;
+}
+
+#nav a{
+    font-weight:900;
+    text-decoration:none;
+    color:#111;
+    margin-right:30px;
+}
+
+#btmlft{
+    position:absolute;
+    bottom:10%;
+    left:5%;
+    width:180px;
+}
+
+#btmlft h3 {
+    font-weight:800;
+    font-size:20px;
+}
+
+#btmlft h4{
+    margin-top:30px;
+    font-weight:800;
+    font-size:17px;
+}
+
+#btmlft p{
+    font-size:15px;
+}
+
+#btmbar{
+    position:absolute;
+    display:flex;
+    justify-content:space-between;
+    bottom:0;
+    left:0;
+    padding:15px 60px; 
+    width: 100%;
+}
+
+#btmbar a{
+    font-size:28px;
+    text-decoration:none;
+    color:black;
+    font-weight:800;
+}
+
+
+#main>img {
+    position:absolute;
+}
+
+#img1{
+    top:40%;
+    left:57%;
+    height:350px;
+    border-radius:50px;
+}
+
+#img2{
+    top:65%;
+    left:48%;
+    height:220px;
+    width:160px;
+    border-radius:50px;
+}
+#img3{
+    height:250px;
+    top:48%;
+    left:40%;
+    border-radius:50px;
+}
